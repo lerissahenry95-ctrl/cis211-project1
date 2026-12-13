@@ -98,6 +98,13 @@ def planner_page():
     if show_chart:
         st.bar_chart(components, x="Component", y="Cost ($)")
 
+    with st.expander("How this estimate works"):
+        st.write(
+            "The planner uses the fixed classroom rates shown in the assignment. At 50 or more attendees, "
+            "the refreshments receive a 10% discount. The room fee is a flat amount and is added after "
+            "the refreshment discount. A zero balance means the budget exactly covers the estimate. "
+            "No tax or other charges are added."
+        )
 
 
 # Keep the instructor-supplied three-page navigation structure.
